@@ -15,3 +15,16 @@ Publish the main branch root through GitHub Pages. The public Supabase configura
 ## Team collaboration
 
 Add links to the incoming and outgoing merged pull requests here after both are completed. The contributor page and JSON file must be added by the partner through a pull request.
+
+## Team Collaboration
+
+- Student ID: 74149
+- Partner Student ID: 73841
+
+### Pull Requests
+
+- Incoming Pull Request:
+  https://github.com/vistula-team-project-74149/vistula-task-manager/pull/1
+
+- Outgoing Pull Request:
+  https://github.com/vistula-team-project-73841/vistula-task-manager/pull/1
