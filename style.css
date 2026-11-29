@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #f2f5f9; color: #182538; }
+main { max-width: 760px; margin: 32px auto; padding: 0 16px; }
+header, section { background: white; padding: 24px; border: 1px solid #dce3ec; border-radius: 12px; margin-bottom: 16px; }
+h1, h2, h3 { margin: 0 0 12px; } a { color: #2458ad; }
+label { display: block; font-weight: 600; margin: 12px 0 4px; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #aebacb; border-radius: 6px; font: inherit; }
+textarea { min-height: 76px; resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+button { border: 0; border-radius: 6px; padding: 9px 14px; background: #2458ad; color: white; font: inherit; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; } button[hidden] { display: none; }
+.delete-task { background: #a52c3b; } .toggle-task { background: #27664c; } #cancel-edit { background: #596577; }
+.task-item { border: 1px solid #dce3ec; border-radius: 8px; padding: 16px; margin-top: 12px; overflow-wrap: anywhere; }
+.task-description { white-space: pre-wrap; } .task-status { font-weight: 600; } #status-message { color: #27664c; } #status-message.error { color: #a52c3b; }
