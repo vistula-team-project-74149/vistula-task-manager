@@ -12,10 +12,6 @@ A simple task management application built with HTML, CSS, JavaScript and Supaba
 
 Publish the main branch root through GitHub Pages. The public Supabase configuration is stored in `config.json`. The database uses a public demonstration `tasks` table with CRUD policies. Only test data should be stored.
 
-## Team collaboration
-
-Add links to the incoming and outgoing merged pull requests here after both are completed. The contributor page and JSON file must be added by the partner through a pull request.
-
 ## Team Collaboration
 
 - Student ID: 74149
